@@ -34,7 +34,11 @@ Projects are experimental; see each repository for its own status and limitation
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aunvek&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0b0b0d&amp;title_color=c43c53&amp;text_color=e8dfe0&amp;icon_color=c43c53&amp;rank_icon=github" alt="GitHub statistics for aunvek" width="450">
+<img src="assets/activity.svg" alt="verko. project snapshot: 3 public projects, 0 stars, 0 forks" width="720">
+
+<sub>Snapshot: December 9, 2026 · selected projects only</sub>
+
+[View live GitHub contributions](https://github.com/aunvek#year-list)
 
 </div>
 
