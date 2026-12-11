@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="aunvek. — Code in silence." width="100%">
+<img src="assets/banner.svg" alt="aunvek. — software engineering portfolio" width="100%">
 
 <br>
 
-**SOFTWARE / GAME SYSTEMS / DISCORD BOTS / INTERFACE ENGINEERING**
+**SOFTWARE ENGINEERING / GAME SYSTEMS / DISCORD AUTOMATION**
 
-`build. test. refine.`
+<sub>BUILD. TEST. REFINE.</sub>
 
 <br><br>
 
-<a href="#featured-project">FEATURED PROJECT</a> &nbsp;·&nbsp;
-<a href="#selected-work">PROJECTS</a> &nbsp;·&nbsp;
-<a href="#toolkit">TOOLKIT</a> &nbsp;·&nbsp;
-<a href="#approach">APPROACH</a>
+<a href="#featured-systems">FEATURED SYSTEMS</a> &nbsp;·&nbsp;
+<a href="#selected-work">SELECTED WORK</a> &nbsp;·&nbsp;
+<a href="#technical-focus">TECHNICAL FOCUS</a> &nbsp;·&nbsp;
+<a href="#engineering-principles">ENGINEERING PRINCIPLES</a>
 
 </div>
 
@@ -21,29 +21,27 @@
 
 ### 01 / profile
 
-I build software across game systems, Discord bots, tooling and interfaces. My work ranges from persistent RPG systems in Python to client-side UI, visual systems and physics experiments in Luau.
+I build software across backend systems, game mechanics, Discord platforms and interface engineering. My work spans Python services and persistent data models, alongside Luau tooling for real-time experiences.
 
-I value deliberate engineering: understand the existing system, make focused changes, test edge cases and keep behavior predictable.
+I focus on understanding existing systems, designing for failure, testing edge cases and keeping behavior predictable as projects grow.
 
-### 02 / featured project
+### 02 / featured systems
 
 <div align="center">
 
-<img src="assets/kasane-ocean.jpg" alt="Kasane visual — red-haired woman facing the sea at twilight" width="100%">
+<img src="assets/kasane-ocean.svg" alt="Anime-inspired artwork: a red-haired woman holding a rose while watching the ocean at twilight" width="100%">
 
 <br><br>
 
 # KASANE
 
-**A persistent RPG experience for Discord.**
+**A persistent multiplayer RPG for Discord.**
 
-A Python-based Discord RPG bot built around interconnected game systems, including commands, interfaces, economy, PvP and persistent player data.
+A Python-based RPG platform focused on interconnected progression, economy, combat, multiplayer features and persistent player data.
 
-`PYTHON` &nbsp;·&nbsp; `SQLITE` &nbsp;·&nbsp; `DISCORD`
+<code>PYTHON</code> &nbsp;·&nbsp; <code>SQLITE</code> &nbsp;·&nbsp; <code>DISCORD</code>
 
-[**OPEN KASANE REPOSITORY ↗**](https://github.com/aunvek/Kasane)
-
-<sub>v8.0.0-dev.1 · PRIVATE REPOSITORY</sub>
+<sub>ACTIVE DEVELOPMENT / RPG SYSTEMS</sub>
 
 </div>
 
@@ -53,32 +51,35 @@ A Python-based Discord RPG bot built around interconnected game systems, includi
 | :--- | :--- | :--- |
 | [**verko.**](https://github.com/aunvek/verko) | Client utilities, visual modules and HUD for Nexus Duels. | Luau |
 | [**verko. / Flick**](https://github.com/aunvek/verko-flick) | Independent Flick edition built on the verko. interface and configuration foundation. | Luau |
-| [**verko. / Pool**](https://github.com/aunvek/verko-pool) | Experimental trajectory simulation, collision handling and table geometry analysis. | Luau |
+| [**verko. / Pool**](https://github.com/aunvek/verko-pool) | Trajectory simulation, collision handling and table geometry analysis. | Luau |
 | [**verko. / Arsenal**](https://github.com/aunvek/verko-arsenal) | Client-side prototype for owned or explicitly authorized Roblox experiences. | Luau |
 
-### 04 / toolkit
+### 04 / technical focus
 
-`Python` · `Luau` · `Lua` · `SQLite` · `Discord` · `Roblox Studio` · `Git` · `GitHub`
+- **Backend engineering** — application structure, persistence, data integrity and service reliability.
+- **Game systems** — progression, economy, combat logic, physics and interconnected mechanics.
+- **Discord platforms** — bot architecture, automation, command systems and community workflows.
+- **Interface engineering** — compact UI, visual feedback, configuration and usability.
 
-### 05 / approach
+### 05 / technology
 
-- **Stability first.** Prefer predictable behavior over unnecessary complexity.
-- **Respect existing systems.** Improve what is already working instead of rebuilding it without reason.
-- **Test the edges.** Check failure paths, performance and compatibility—not just the happy path.
-- **Document honestly.** Keep project status, limitations and validation clear.
+<code>Python</code> · <code>Luau</code> · <code>Lua</code> · <code>SQLite</code> · <code>Discord API</code> · <code>Roblox Studio</code> · <code>Git</code> · <code>GitHub</code>
 
-### 06 / project notes
+### 06 / engineering principles
 
-The repositories include active development, experiments and prototypes. Runtime compatibility and validation status are documented in each project; check its README for current details.
+- **Stability first.** Predictable behavior over unnecessary complexity.
+- **Preserve what works.** Improve existing systems instead of rebuilding them without evidence.
+- **Test the edges.** Validate failure paths, compatibility and performance.
+- **Document honestly.** Separate implemented features from experiments and planned work.
 
 ---
 
 <div align="center">
 
-<sub>VERKO. / AUNVEK &amp; GPT-6.2</sub>
+<sub>AUNVEK / SOFTWARE ENGINEERING</sub>
 
 <br>
 
-<a href="https://github.com/aunvek#year-list"><sub>GITHUB ACTIVITY</sub></a>
+<sub>VERKO. — BUILDING SYSTEMS WITH INTENT.</sub>
 
 </div>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="832" height="466" viewBox="0 0 832 466" role="img" aria-labelledby="title desc">
+<title id="title">Kasane — anime-inspired twilight artwork</title>
+<desc id="desc">A red-haired woman holding a rose watches the ocean at twilight. The waves, halo and windblown hair move subtly.</desc>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#090d18"/><stop offset=".48" stop-color="#25202d"/><stop offset=".78" stop-color="#813a49"/><stop offset="1" stop-color="#d06b69"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1a2433"/><stop offset=".55" stop-color="#111a28"/><stop offset="1" stop-color="#080d16"/></linearGradient>
+ <linearGradient id="dress" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26212a"/><stop offset=".45" stop-color="#11131b"/><stop offset="1" stop-color="#05070d"/></linearGradient>
+ <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#df6875"/><stop offset=".35" stop-color="#a43b50"/><stop offset="1" stop-color="#401a2a"/></linearGradient>
+ <radialGradient id="horizonGlow"><stop stop-color="#e96a69" stop-opacity=".48"/><stop offset="1" stop-color="#e96a69" stop-opacity="0"/></radialGradient>
+ <radialGradient id="haloGlow"><stop stop-color="#ef536b" stop-opacity=".32"/><stop offset="1" stop-color="#ef536b" stop-opacity="0"/></radialGradient>
+ <clipPath id="seaClip"><rect x="0" y="226" width="832" height="240"/></clipPath>
+ <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+</defs>
+<rect width="832" height="466" fill="url(#sky)"/>
+<ellipse cx="422" cy="225" rx="360" ry="115" fill="url(#horizonGlow)" filter="url(#blur)"/>
+<g fill="none" stroke-linecap="round">
+ <path d="M0 120Q80 90 155 111T310 102T490 108T660 88T832 103" stroke="#a94c5b" stroke-opacity=".24" stroke-width="16"/>
+ <path d="M0 154Q95 129 190 146T390 137T590 141T832 129" stroke="#d05d65" stroke-opacity=".18" stroke-width="5"/>
+ <path d="M0 183Q120 167 224 177T444 171T665 176T832 165" stroke="#e27a70" stroke-opacity=".2" stroke-width="2"/>
+</g>
+<path d="M0 224H832" stroke="#f18a79" stroke-opacity=".55" stroke-width="2"/>
+<rect y="226" width="832" height="240" fill="url(#sea)"/>
+<g clip-path="url(#seaClip)">
+ <g fill="none" stroke-linecap="round" opacity=".8">
+  <path d="M-30 260Q60 248 145 259T315 259T485 255T655 259T860 255" stroke="#8c5660" stroke-opacity=".28" stroke-width="3"/>
+  <path d="M-20 286Q85 276 175 286T355 286T535 282T715 285T860 281" stroke="#b45e66" stroke-opacity=".24" stroke-width="2"/>
+  <path d="M-50 314Q55 298 150 315T340 313T530 310T720 314T870 309" stroke="#d47b75" stroke-opacity=".25" stroke-width="3"/>
+  <path d="M-10 342Q90 331 190 342T390 340T590 340T850 337" stroke="#9b6470" stroke-opacity=".25" stroke-width="2"/>
+  <path d="M-60 375Q50 356 155 375T365 372T575 370T785 374T890 368" stroke="#c47779" stroke-opacity=".22" stroke-width="3"/>
+  <path d="M-20 405Q90 392 190 406T390 402T590 401T850 400" stroke="#d98a82" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M-30 440Q90 424 190 440T390 437T590 433T850 435" stroke="#b46d76" stroke-opacity=".24" stroke-width="2"/>
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;-18 0;0 0" dur="12s" repeatCount="indefinite"/>
+   <path d="M-80 350Q20 320 90 352T250 349T410 346T570 350T730 345T910 347" stroke="#f3b0a0" stroke-opacity=".6" stroke-width="3"/>
+   <path d="M-60 390Q25 369 110 392T280 389T450 385T620 390T790 384T900 386" stroke="#f0a49a" stroke-opacity=".42" stroke-width="2"/>
+  </g>
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;14 0;0 0" dur="9s" repeatCount="indefinite"/>
+   <path d="M-40 300Q60 286 130 301T270 299T410 296T550 301T690 297T870 298" stroke="#e2a0a0" stroke-opacity=".28" stroke-width="2"/>
+  </g>
+ </g>
+ <path d="M0 456Q110 432 225 452T450 450T670 447T832 449V466H0Z" fill="#05070d" opacity=".8"/>
+</g>
+<path d="M0 416Q45 394 78 409Q111 420 148 411L191 466H0Z" fill="#080b13"/>
+<path d="M640 430Q684 405 715 418Q760 428 832 402V466H640Z" fill="#070a12"/>
+<path d="M12 420Q55 405 86 417M683 429Q735 411 790 418" fill="none" stroke="#6b414b" stroke-opacity=".6" stroke-width="3"/>
+<ellipse cx="456" cy="147" rx="112" ry="138" fill="url(#haloGlow)" filter="url(#blur)"/>
+<g id="woman">
+ <path d="M407 159Q378 164 363 194L348 273Q344 348 301 466H592Q553 369 559 274L543 194Q525 165 495 158L453 180Z" fill="url(#dress)" stroke="#30232e" stroke-width="2"/>
+ <path d="M385 194Q418 222 453 224Q488 220 526 191M361 278Q411 299 456 296Q511 299 551 275" fill="none" stroke="#51404a" stroke-opacity=".58" stroke-width="2"/>
+ <path d="M349 362Q399 386 451 379Q505 384 565 356" fill="none" stroke="#342832" stroke-opacity=".65" stroke-width="3"/>
+ <path d="M424 113L424 159Q452 177 480 156L478 111Z" fill="#b77d79"/>
+ <path d="M414 75Q422 45 458 47Q491 49 499 82L492 132Q477 155 451 155Q424 146 414 119Z" fill="#b87f7b"/>
+ <path d="M410 99Q390 45 431 30Q472 12 500 54Q519 85 492 144Q488 190 509 229Q492 258 475 280Q456 246 442 221Q411 196 404 154Q390 121 410 99Z" fill="url(#hair)" stroke="#62273a" stroke-width="2"/>
+ <path d="M412 91Q401 44 438 30Q476 21 496 60Q502 82 486 108Q471 77 452 67Q439 93 411 117Z" fill="#9f394e"/>
+ <path d="M423 64Q443 39 469 48M411 91Q423 115 414 148M493 79Q508 118 494 161" fill="none" stroke="#e57a82" stroke-opacity=".55" stroke-width="3"/>
+ <path d="M467 123C485 152 456 168 477 191C494 211 466 229 482 251C495 270 476 292 469 315" fill="none" stroke="#481b2b" stroke-width="20" stroke-linecap="round"/>
+ <path d="M467 123C485 152 456 168 477 191C494 211 466 229 482 251C495 270 476 292 469 315" fill="none" stroke="#c25065" stroke-opacity=".82" stroke-width="4" stroke-linecap="round" stroke-dasharray="11 8"/>
+ <path d="M385 202Q405 226 430 245L457 258Q468 263 474 252Q480 242 466 235L431 211" fill="none" stroke="#15141b" stroke-width="20" stroke-linecap="round"/>
+ <path d="M520 204Q505 228 491 245L473 258Q463 265 456 254Q451 245 461 237L488 211" fill="none" stroke="#15141b" stroke-width="18" stroke-linecap="round"/>
+ <path d="M465 249Q451 252 451 264Q454 276 468 274L480 263Q486 253 477 247" fill="#b77d79"/>
+ <path d="M468 225Q469 248 462 281" fill="none" stroke="#62845c" stroke-width="3"/>
+ <path d="M464 257Q443 242 438 253Q445 268 464 263M465 270Q485 253 492 265Q485 279 465 276" fill="#4d7654"/>
+ <g transform="translate(469 225)"><path d="M0 0C-15-11-24 3-11 12C-24 24-5 33 3 20C16 33 28 16 15 9C22-5 6-14 0 0Z" fill="#a73e55" stroke="#642236" stroke-width="1.5"/><path d="M-7 6Q1-7 10 5Q15 14 3 19Q-5 14-7 6Z" fill="#d36a78"/><circle cx="2" cy="8" r="3" fill="#f1a0a2"/></g>
+ <g fill="none" stroke="#c85b6c" stroke-width="2" stroke-linecap="round">
+  <path d="M413 82Q372 112 381 157M423 89Q377 132 366 172M490 79Q526 106 513 149">
+   <animateTransform attributeName="transform" type="rotate" values="-1 450 140;1 450 140;-1 450 140" dur="6s" repeatCount="indefinite"/>
+  </path>
+ </g>
+</g>
+<ellipse cx="456" cy="30" rx="35" ry="8" fill="none" stroke="#ef6277" stroke-width="3" opacity=".85">
+ <animate attributeName="opacity" values=".4;1;.4" dur="3.6s" repeatCount="indefinite"/>
+ <animate attributeName="rx" values="31;38;31" dur="3.6s" repeatCount="indefinite"/>
+</ellipse>
+<ellipse cx="456" cy="30" rx="53" ry="19" fill="none" stroke="#d84d68" stroke-opacity=".3" stroke-width="1"><animate attributeName="stroke-opacity" values=".1;.42;.1" dur="3.6s" repeatCount="indefinite"/></ellipse>
+<g fill="#d95a70" opacity=".75">
+ <path d="M176 137q8-11 15 1q-8 12-15-1Z"><animateTransform attributeName="transform" type="translate" values="0 0;58 24;0 0" dur="10s" repeatCount="indefinite"/></path>
+ <path d="M615 108q7-9 13 1q-7 10-13-1Z"><animateTransform attributeName="transform" type="translate" values="0 0;-48 28;0 0" dur="12s" repeatCount="indefinite"/></path>
+ <path d="M285 224q6-8 11 1q-6 8-11-1Z"><animateTransform attributeName="transform" type="translate" values="0 0;28 -18;0 0" dur="8s" repeatCount="indefinite"/></path>
+</g>
+<rect x="1" y="1" width="830" height="464" fill="none" stroke="#7b3a4a" stroke-opacity=".5"/>
+</svg>
