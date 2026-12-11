@@ -4,12 +4,13 @@
 
 <br>
 
-**SOFTWARE / GAME SYSTEMS / INTERFACE ENGINEERING**
+**SOFTWARE / GAME SYSTEMS / DISCORD BOTS / INTERFACE ENGINEERING**
 
 `build. test. refine.`
 
 <br><br>
 
+<a href="#featured-project">FEATURED PROJECT</a> &nbsp;·&nbsp;
 <a href="#selected-work">PROJECTS</a> &nbsp;·&nbsp;
 <a href="#toolkit">TOOLKIT</a> &nbsp;·&nbsp;
 <a href="#approach">APPROACH</a>
@@ -20,11 +21,29 @@
 
 ### 01 / profile
 
-I build software focused on game systems, tooling and interfaces. My public work is mainly written in **Luau** for Roblox, spanning client-side UI, visual systems and physics experiments.
+I build software across game systems, Discord bots, tooling and interfaces. My work ranges from persistent RPG systems in Python to client-side UI, visual systems and physics experiments in Luau.
 
 I value deliberate engineering: understand the existing system, make focused changes, test edge cases and keep behavior predictable.
 
-### 02 / selected work
+### 02 / featured project
+
+<div align="center">
+
+# KASANE
+
+**A persistent RPG experience for Discord.**
+
+A Python-based Discord RPG bot built around interconnected game systems, including commands, interfaces, economy, PvP and persistent player data.
+
+`PYTHON` &nbsp;·&nbsp; `SQLITE` &nbsp;·&nbsp; `DISCORD`
+
+[**OPEN KASANE REPOSITORY ↗**](https://github.com/aunvek/Kasane)
+
+<sub>v8.0.0-dev.1 · PRIVATE REPOSITORY</sub>
+
+</div>
+
+### 03 / selected work
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
@@ -33,20 +52,20 @@ I value deliberate engineering: understand the existing system, make focused cha
 | [**verko. / Pool**](https://github.com/aunvek/verko-pool) | Experimental trajectory simulation, collision handling and table geometry analysis. | Luau |
 | [**verko. / Arsenal**](https://github.com/aunvek/verko-arsenal) | Client-side prototype for owned or explicitly authorized Roblox experiences. | Luau |
 
-### 03 / toolkit
+### 04 / toolkit
 
-`Luau` · `Lua` · `Roblox Studio` · `Git` · `GitHub`
+`Python` · `Luau` · `Lua` · `SQLite` · `Discord` · `Roblox Studio` · `Git` · `GitHub`
 
-### 04 / approach
+### 05 / approach
 
 - **Stability first.** Prefer predictable behavior over unnecessary complexity.
 - **Respect existing systems.** Improve what is already working instead of rebuilding it without reason.
 - **Test the edges.** Check failure paths, performance and compatibility—not just the happy path.
 - **Document honestly.** Keep project status, limitations and validation clear.
 
-### 05 / project notes
+### 06 / project notes
 
-The public repositories include experiments and prototypes. Runtime compatibility and validation status are documented in each project; check its README for current details.
+The repositories include active development, experiments and prototypes. Runtime compatibility and validation status are documented in each project; check its README for current details.
 
 ---
 
