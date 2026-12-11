@@ -29,6 +29,10 @@ I value deliberate engineering: understand the existing system, make focused cha
 
 <div align="center">
 
+<img src="assets/kasane-ocean.jpg" alt="Kasane visual — red-haired woman facing the sea at twilight" width="100%">
+
+<br><br>
+
 # KASANE
 
 **A persistent RPG experience for Discord.**
