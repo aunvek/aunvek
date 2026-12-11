@@ -4,48 +4,58 @@
 
 <br>
 
-**LUAU / GAME SYSTEMS / INTERFACE DESIGN**
+**SOFTWARE / GAME SYSTEMS / INTERFACE ENGINEERING**
 
 `build. test. refine.`
 
+<br><br>
+
+<a href="#selected-work">PROJECTS</a> &nbsp;·&nbsp;
+<a href="#toolkit">TOOLKIT</a> &nbsp;·&nbsp;
+<a href="#approach">APPROACH</a>
+
 </div>
 
 ---
 
-### 01 / about
+### 01 / profile
 
-I work on Luau projects, real-time interfaces, visual systems and physics experiments. I enjoy building compact interfaces with a dark, minimal visual identity.
+I build software focused on game systems, tooling and interfaces. My public work is mainly written in **Luau** for Roblox, spanning client-side UI, visual systems and physics experiments.
 
-### 02 / selected projects
+I value deliberate engineering: understand the existing system, make focused changes, test edge cases and keep behavior predictable.
 
-| Repository | Project | Focus |
+### 02 / selected work
+
+| Project | Focus | Stack |
 | :--- | :--- | :--- |
-| [**verko.**](https://github.com/aunvek/verko) | Nexus Duels | Client-side visual systems |
-| [**verko. / flick**](https://github.com/aunvek/verko-flick) | Flick | Interface and rendering |
-| [**verko. / pool**](https://github.com/aunvek/verko-pool) | 8 Ball Duels | Experimental trajectory physics |
-
-Projects are experimental; see each repository for its own status and limitations.
+| [**verko.**](https://github.com/aunvek/verko) | Client utilities, visual modules and HUD for Nexus Duels. | Luau |
+| [**verko. / Flick**](https://github.com/aunvek/verko-flick) | Independent Flick edition built on the verko. interface and configuration foundation. | Luau |
+| [**verko. / Pool**](https://github.com/aunvek/verko-pool) | Experimental trajectory simulation, collision handling and table geometry analysis. | Luau |
+| [**verko. / Arsenal**](https://github.com/aunvek/verko-arsenal) | Client-side prototype for owned or explicitly authorized Roblox experiences. | Luau |
 
 ### 03 / toolkit
 
-`Lua` · `Luau` · `Roblox Studio` · `Git` · `GitHub`
+`Luau` · `Lua` · `Roblox Studio` · `Git` · `GitHub`
 
-### 04 / activity
+### 04 / approach
 
-<div align="center">
+- **Stability first.** Prefer predictable behavior over unnecessary complexity.
+- **Respect existing systems.** Improve what is already working instead of rebuilding it without reason.
+- **Test the edges.** Check failure paths, performance and compatibility—not just the happy path.
+- **Document honestly.** Keep project status, limitations and validation clear.
 
-<img src="assets/activity.svg" alt="verko. project snapshot: 3 public projects, 0 stars, 0 forks" width="720">
+### 05 / project notes
 
-<sub>Snapshot: December 9, 2026 · selected projects only</sub>
-
-[View live GitHub contributions](https://github.com/aunvek#year-list)
-
-</div>
+The public repositories include experiments and prototypes. Runtime compatibility and validation status are documented in each project; check its README for current details.
 
 ---
 
 <div align="center">
 
-<sub>VERKO. PROJECT / AUNVEK &amp; GPT-6.2</sub>
+<sub>VERKO. / AUNVEK &amp; GPT-6.2</sub>
+
+<br>
+
+<a href="https://github.com/aunvek#year-list"><sub>GITHUB ACTIVITY</sub></a>
 
 </div>
